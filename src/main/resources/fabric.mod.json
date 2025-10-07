@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "beyondtheend",
+	"version": "${version}",
+	"name": "Beyond The End",
+	"description": "What is beyond the end?",
+	"authors": [
+		"dragonzuke"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/arcane-arts/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.zuke.beyondtheend.BeyondTheEnd"
+		],
+		"client": [
+			"net.zuke.beyondtheend.BeyondTheEndClient"
+		],
+		"fabric-datagen": [
+			"net.zuke.beyondtheend.BeyondTheEndDataGenerator"
+		]
+	},
+	"mixins": [
+		"beyondtheend.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.15.11",
+		"minecraft": "~1.20.6",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
